@@ -1,9 +1,10 @@
-export default function MovieDetails({rating, isFeatured})
+export default function MovieDetails({year, director, duration})
 {
     return(
         <div>
-            <p>Rating: {rating} </p>
-            {isFeatured && <strong>⭐ Featured Movie</strong>}
+            <h5>{year}</h5>
+            <p>{director}</p>
+            <p>{duration}</p>
         </div>
     )
 }
