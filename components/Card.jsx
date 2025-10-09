@@ -1,7 +1,7 @@
 import data from "../data.js";
 
-import MovieRating from "./moiveComponents/movieRating.jsx";
-import MovieDetails from "./moiveComponents/movieDetails.jsx";
+import MovieRating from "./movieComponents/movieRating.jsx";
+import MovieDetails from "./movieComponents/movieDetails.js";
 
 export default function Card()
 {   
