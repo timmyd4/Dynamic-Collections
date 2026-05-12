@@ -1,16 +1,79 @@
-# React + Vite
+# Dynamic Collections 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application for browsing a curated movie collection, displaying film details like director, runtime, and public ratings — built with fully custom React components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Browse a curated collection of movies with key details
+- View director, runtime, and public audience ratings per film
+- Mark and track favorite movies with a custom-built favorites component
+- All UI components built from scratch — no component libraries
+- Local data-driven architecture via `data.js` — no backend required
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+| Technology | Purpose |
+|---|---|
+| React | Component-based UI |
+| Vite | Build tool & dev server |
+| JavaScript | App logic & data handling |
+| CSS | Custom styling |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm
+
+### Installation
+
+```bash
+# Clone the repo
+git clone https://github.com/timmyd4/Dynamic-Collections.git
+cd Dynamic-Collections
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```
+Dynamic-Collections/
+├── components/       # Custom React components
+├── src/              # Source files
+├── public/           # Static assets
+├── data.js           # Local movie dataset
+├── index.jsx         # React root
+├── index.css         # Global styles
+└── index.html        # HTML entry point
+```
+
+## What I Learned
+
+- Building reusable, custom React components without relying on UI libraries
+- Passing and managing data through props across a component tree
+- Structuring a data-driven React app using a local data file
+- Handling user interactions like favoriting items with React state
+
+## Author
+
+**Timothy** — [GitHub](https://github.com/timmyd4)
+
+---
+
+*Built with React + Vite.*
